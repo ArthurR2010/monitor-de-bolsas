@@ -14,12 +14,12 @@ Confira país, requisitos e prazo na publicação original.
 
 ## Outras publicações do feed
 
+- <a href="https://www.estudarfora.org.br/episodios-podcast-encontro-de-geracoes/">Escute todos os episódios do podcast Encontro de Gerações!</a> — Publicação: 26/11/2026
+- <a href="https://www.estudarfora.org.br/siglas-estudar-fora/">MBA, M.Sc, Ph.D, LL.M, B.Sc… Saiba o que significam todas essas siglas</a> — Publicação: 26/11/2026
 - <a href="https://www.estudarfora.org.br/estudar-na-australia-vantagem/">Por que estudar na Austrália? Veja algumas vantagens para brasileiros</a> — Publicação: 19/11/2026
 - <a href="https://www.estudarfora.org.br/hackbrasil/">HackBrasil abre um mês de hackathon online para todo o país, com final em São Paulo</a> — Publicação: 18/11/2026
 - <a href="https://www.estudarfora.org.br/podcast-encontro-de-geracoes-efeito-multiplicador/">Podcast Encontro de Gerações | Efeito multiplicador</a> — Publicação: 18/11/2026
 - <a href="https://www.estudarfora.org.br/universidades-publicas-privadas-eua/">Qual a diferença entre universidades públicas e privadas nos EUA?</a> — Publicação: 12/11/2026
 - <a href="https://www.estudarfora.org.br/a-importancia-das-cartas-de-recomendacao-no-processo-de-selecao-para-pos/">A importância das cartas de recomendação na seleção para pós</a> — Publicação: 11/11/2026
-- <a href="https://www.estudarfora.org.br/podcast-encontro-de-geracoes-comunidade-transformadora/">Podcast Encontro de Gerações | Comunidade transformadora</a> — Publicação: 06/11/2026
-- <a href="https://www.estudarfora.org.br/video-como-e-estudar-em-harvard-rotina-aulas-no-mit-e-vida-no-campus/">Vídeo | Como é estudar em Harvard? Rotina, aulas no MIT e vida no campus</a> — Publicação: 04/11/2026
 
 Total de publicações listadas: 10
