@@ -16,10 +16,10 @@ Confira país, requisitos e prazo na publicação original.
 
 ## Outras publicações do feed
 
+- <a href="https://www.estudarfora.org.br/gaokao-exame-mais-disputado-do-mundo/">O que o Gaokao, exame mais disputado do mundo, ensina sobre a China. E sobre o Brasil</a> — Publicação: 11/12/2026
+- <a href="https://www.estudarfora.org.br/faq-principais-perguntas-sobre-estudar-na-china/">FAQ: principais perguntas sobre estudar na China</a> — Publicação: 11/12/2026
 - <a href="https://www.estudarfora.org.br/neuroexplica-divulgacao-cientifica/">Conheça o NeuroExplica, portal de divulgação científica criado por estudantes do Prep Program</a> — Publicação: 10/12/2026
 - <a href="https://www.estudarfora.org.br/visto-de-estudante-eua-7-passos/">Como tirar visto de estudante para os EUA em 7 passos</a> — Publicação: 10/12/2026
 - <a href="https://www.estudarfora.org.br/mba-internacional-blended-bebs/">MBA internacional blended: saiba o que é e como fazer um</a> — Publicação: 08/12/2026
-- <a href="https://www.estudarfora.org.br/longe-de-casa-perto-de-um-sonho/">Longe de casa, perto de um sonho</a> — Publicação: 04/12/2026
-- <a href="https://www.estudarfora.org.br/como-foi-study-in-the-uk-day-recursos-universidades/">Saiba como foi o Study in the UK Day e acesse os recursos oferecidos pelas universidades!</a> — Publicação: 04/12/2026
 
 Total de publicações listadas: 10
