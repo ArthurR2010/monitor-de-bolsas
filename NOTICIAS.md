@@ -16,10 +16,10 @@ Confira país, requisitos e prazo na publicação original.
 
 ## Outras publicações do feed
 
+- <a href="https://www.estudarfora.org.br/do-para-a-pequim-por-que-uma-brasileira-de-18-anos-trocou-columbia-pela-tsinghua/">Do Pará a Pequim: por que uma brasileira de 18 anos trocou Columbia pela Tsinghua</a> — Publicação: 18/12/2026
 - <a href="https://www.estudarfora.org.br/visto-australiano-para-estudantes-como-conseguir/">Visto australiano para estudantes: como conseguir?</a> — Publicação: 16/12/2026
 - <a href="https://www.estudarfora.org.br/c9-universidades/">Como são as C9, universidades que compõem a “Ivy League chinesa”</a> — Publicação: 15/12/2026
 - <a href="https://www.estudarfora.org.br/gaokao-exame-mais-disputado-do-mundo/">O que o Gaokao, exame mais disputado do mundo, ensina sobre a China. E sobre o Brasil</a> — Publicação: 11/12/2026
 - <a href="https://www.estudarfora.org.br/faq-principais-perguntas-sobre-estudar-na-china/">FAQ: principais perguntas sobre estudar na China</a> — Publicação: 11/12/2026
-- <a href="https://www.estudarfora.org.br/neuroexplica-divulgacao-cientifica/">Conheça o NeuroExplica, portal de divulgação científica criado por estudantes do Prep Program</a> — Publicação: 10/12/2026
 
 Total de publicações listadas: 10
